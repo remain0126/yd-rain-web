@@ -497,8 +497,8 @@
   ]
  },
  "visits": {
-  "total": 22,
-  "entries": 17,
+  "total": 24,
+  "entries": 18,
   "byHour": [
    3,
    0,
@@ -523,7 +523,7 @@
    0,
    0,
    2,
-   1
+   3
   ],
   "byHourEntry": [
    3,
@@ -549,7 +549,7 @@
    0,
    0,
    2,
-   1
+   2
   ],
   "uniq": [
    "ltkwsw3x",
@@ -560,7 +560,7 @@
  },
  "push": {
   "sent": 43,
-  "acked": 20,
+  "acked": 19,
   "subscribers": 3,
   "byType": {
    "해제예정": {
@@ -569,7 +569,7 @@
    },
    "상황 종료": {
     "sent": 3,
-    "acked": 3
+    "acked": 2
    }
   },
   "byWarning": {
@@ -645,7 +645,7 @@
     "title": "상황 종료",
     "at": "2026-12-14 23:01:09",
     "sent": 3,
-    "acked": 3,
+    "acked": 2,
     "warnings": [],
     "eid_counted": true
    }
@@ -695,5 +695,5 @@
    "warnings": []
   }
  ],
- "updated_at": "2026-12-14 23:59:07"
+ "updated_at": "2026-12-14 23:59:25"
 }
